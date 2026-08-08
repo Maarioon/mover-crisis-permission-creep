@@ -1,0 +1,4 @@
+username,current_role,expected_group
+jane.doe,Engineer,Engineer
+john.smith,SRE,SRE
+alice.jones,Billing,Billing

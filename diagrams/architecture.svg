@@ -1,0 +1,21 @@
+<svg width="880" height="220" viewBox="0 0 880 220" xmlns="http://www.w3.org/2000/svg" role="img">
+  <title>Mover Crisis Cleanup Architecture</title>
+  <desc>The script cross-references actual IAM group memberships against an expected roster sourced from HR, flagging stale group memberships left over from a previous internal role as permission creep candidates for removal.</desc>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="#444441" stroke-width="1.5"/></marker></defs>
+  <rect width="880" height="220" fill="#FFFFFF"/>
+  <g><rect x="20" y="30" width="180" height="55" rx="8" fill="#F1EFE8" stroke="#888780"/>
+  <text x="110" y="52" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#2C2C2A">Actual IAM Groups</text>
+  <text x="110" y="68" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#5F5E5A">list_groups_for_user</text></g>
+  <g><rect x="20" y="135" width="180" height="55" rx="8" fill="#FAEEDA" stroke="#854F0B"/>
+  <text x="110" y="157" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#412402">Expected Roster</text>
+  <text x="110" y="173" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#854F0B">from HR / people-ops</text></g>
+  <line x1="200" y1="58" x2="330" y2="105" stroke="#444441" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="200" y1="162" x2="330" y2="115" stroke="#444441" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <g><rect x="335" y="85" width="200" height="55" rx="8" fill="#FBEAF0" stroke="#993556"/>
+  <text x="435" y="107" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#4B1528">Cross-reference</text>
+  <text x="435" y="123" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#993556">find stale group memberships</text></g>
+  <line x1="535" y1="112" x2="590" y2="112" stroke="#444441" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <g><rect x="595" y="85" width="240" height="55" rx="8" fill="#E1F5EE" stroke="#0F6E56"/>
+  <text x="715" y="107" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#04342C">Findings report + optional cleanup</text>
+  <text x="715" y="123" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#0F6E56">--dry-run by default</text></g>
+</svg>
